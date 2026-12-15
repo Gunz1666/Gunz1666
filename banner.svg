@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#1b2a4a"/><stop offset="1" stop-color="#3b2a5a"/>
+</linearGradient></defs>
+<rect width="1200" height="360" fill="url(#g)"/>
+<circle cx="1030" cy="70" r="150" fill="#f5b45a" opacity=".18"/>
+<circle cx="1030" cy="70" r="78" fill="#f5b45a" opacity=".85"/>
+<g fill="#ffffff" opacity=".75"><circle cx="90" cy="60" r="3"/><circle cx="220" cy="110" r="2"/><circle cx="760" cy="50" r="3"/><circle cx="880" cy="150" r="2"/><circle cx="420" cy="70" r="2"/></g>
+<text x="70" y="150" font-family="Arial, sans-serif" font-size="82" font-weight="bold" fill="#ffffff">Gunz1666</text>
+<rect x="74" y="178" width="180" height="8" rx="4" fill="#f5b45a"/>
+<text x="70" y="245" font-family="Arial, sans-serif" font-size="36" fill="#dbeafe">AI Tools &#8226; Konten &#8226; Web3</text>
+<text x="70" y="300" font-family="Arial, sans-serif" font-size="27" fill="#9fb3c8">Membangun dari nol, satu proyek setiap hari.</text>
+</svg>
