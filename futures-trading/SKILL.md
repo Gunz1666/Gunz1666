@@ -1,12 +1,12 @@
-# Futures Trading — Jonweek
+# Futures Trading
 
-## Aturan Jonweek
+## Aturan utama
 - Timeframe utama 5 menit. Baca arah market dan analisa dulu, jangan asal open posisi.
 - Margin 7 USDT, leverage 50x di everything Telegram. Minimal margin 5 USDT.
-- Tanpa SL (sering jebakan kata Jonweek), close manual.
+- Tanpa SL, close manual.
 - Pantau terus sejak masuk, jangan sampai margin call/likuidasi.
 - Profit: analisa tren. Short + tren masih turun = tahan. Long + tren masih naik = tahan.
-- Tanda balik arah = tutup sepenuhnya saat masih profit, jangan tanya lagi, Jonweek serahkan penuh.
+- Tanda balik arah = tutup sepenuhnya saat masih profit, jangan tanya lagi.
 - Pelajaran 14 Des 2026: short BTC entry 47.887,86 sempat +0,14 lalu mantul, ditahan sampai close -0,13. Kesalahan: tanda balik arah terlambat ditutup.
 
 ## Entry
