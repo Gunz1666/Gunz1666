@@ -27,3 +27,11 @@ Saya membangun dan mempelajari **tools AI, konten video, dan proyek Web3** dari 
 - 📰 [Mra News](https://mranews.pages.dev)
 - 📸 [Instagram @gunz_166](https://www.instagram.com/gunz_166)
 - 𝕏 [@ervangillbert](https://x.com/ervangillbert)
+
+
+## 🏅 Sertifikat AI
+
+- **Google Skills — Introduction to Generative AI** (badge earned 16 Des 2026)
+- **OpenAI Academy — AI Foundations** (selesai 16 Des 2026)
+- **Claude Code in Action** — [Lihat badge](https://academy.claude.com/badges/42c61078-339b-4642-8934-7e4294670656)
+- **Building with the Claude API** — [Lihat badge](https://academy.claude.com/badges/70251db3-c340-49e3-b3ab-acdaa414a85a)
